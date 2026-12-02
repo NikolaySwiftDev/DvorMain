@@ -1,0 +1,319 @@
+"create_event.enter_data" = "Enter event details";
+"create_event.address_placeholder" = "123 Any St., Apt. 1";
+"create_event.players_placeholder" = "8";
+"create_event.time_placeholder" = "11:22";
+"create_event.place_placeholder" = "School #29";
+"create_event.create" = "Create";
+"create_event.event_date" = "Event on";
+"create_event.players" = "Players per team";
+"create_event.start_time" = "Start time";
+"create_event.address" = "Address";
+"create_event.place" = "Place";
+"common.done" = "Done";
+
+"detail.select_event" = "Select an event";
+"detail.add_account" = "Add an account";
+"detail.already_participating" = "You are participating in this event";
+"detail.different_city" = "Your city is different from the place of the event";
+"detail.ready_to_go" = "Do you still want to join?";
+
+"detail.match_reminder" = "Match Reminder";
+"detail.event_tomorrow_at" = "The event will take place tomorrow at";
+
+"detail.queue_added" = "You have been added to the queue. The list of participants is already full, and there may not be enough seats for everyone!";
+"detail.user_added" = "User added";
+
+"detail.save_error" = "Save error";
+
+"detail.not_participating" = "You are not participating in this event";
+"detail.unsubscribed" = "You have unsubscribed from the event";
+"detail.delete_error" = "Error during deletion";
+"detail.already_Has_Event_This_Day" = "You are already participating in another event on this day";
+"create_event.daily_limit" = "The daily event limit has been reached. Try selecting a different date";
+
+"organizer_title" = "Organizer";
+"about_title" = "About";
+"responsibilities_title" = "My responsibilities:";
+"reminder_text" = "Don't forget! After the match/game/event you can rate my performance.";
+"contact_in_chat" = "For any questions, contact me in chat.";
+
+"organizer.meeting_players" = "⚽️ Meeting of players";
+"organizer.team_formation" = "⚽️ Formation of teams";
+"organizer.match_organization" = "⚽️ Organization of the match";
+"organizer.player_replacement" = "⚽️ Replacement of injured or absent players";
+
+"matches.title_sort" = "Sort";
+"matches.title_refresh" = "Refresh";
+"matches.title" = "Matches";
+"matches.title_map" = "Map";
+
+"your_events_on" = "Your events on ";
+"please_select_event" = "Please select an event";
+"need_to_log_in" = "You need to log in";
+"event_not_found" = "Event not found";
+"cannot_delete_not_owned" = "You cannot delete an event you didn't create";
+"delete_error" = "Delete error";
+"need_to_register_to_create" = "You need to register to create an event";
+"need_to_register_to_check" = "You need to register in order to check your profile.";
+"need_to_registe" = "You need to register to use the app.";
+"sign_out_title" = "Sign out?";
+"sign_out_message" = "Are you sure you want to sign out?";
+"yes" = "Yes";
+"hour"="hour";
+"events.current" = "Current";
+"events.yours" = "Yours";
+
+"auth.continue" = "Continue";
+"auth.skip" = "Skip";
+"auth.terms" = "Terms of use";
+"auth.privacy" = "Privacy policy";
+"auth.enter" = "Login";
+"auth.registration" = "Registration";
+
+"onboarding.first.title" = "Your match\nin a couple of taps";
+"onboarding.first.subtitle" = "Create events, invite friends,\nand find nearby players";
+
+"onboarding.second.title" = "Join\nother people's matches";
+"onboarding.second.subtitle" = "See a match? Tap \"I'm in\".\nThe organizer will be notified";
+
+"onboarding.third.title" = "Grow\nas a player";
+"onboarding.third.subtitle" = "Rate each other after the match.\nCollect MVP awards and level up";
+
+"onboarding.logo" = "DVOR";
+"onboarding.skip" = "Skip";
+"onboarding.next" = "Next";
+"onboarding.start" = "Start";
+
+"profile.position.title" = "Position";
+"profile.experience.title" = "Playing experience";
+
+"profile.position.goalkeeper" = "Goalkeeper";
+"profile.position.defender" = "Defender";
+"profile.position.midfielder" = "Midfielder";
+"profile.position.forward" = "Forward";
+
+"profile.experience.less_than_year" = "Less than a year";
+"profile.experience.one_two_years" = "1–2 years";
+"profile.experience.three_four_years" = "3–4 years";
+"profile.experience.five_plus_years" = "5+ years";
+
+"profile.city" = "City";
+
+"registration.photo_picker_error" = "Photo selection error";
+"registration.notifications_disabled" = "Notifications are disabled";
+"registration.unauthorized_user" = "Error: user is not authorized";
+"registration.write_error_title" = "Write error";
+
+"common.continue" = "Continue";
+
+"common.save" = "Save";
+
+"places.full" = "Already full";
+
+"places.remaining.one" = "%d place left";
+"places.remaining.few" = "%d places left";
+"places.remaining.many" = "%d places left";
+
+"auth.no_user" = "No user found";
+
+"firebase.invalid_event_id" = "The event ID cannot be empty";
+"firebase.event_not_found" = "Event not found";
+"firebase.invalid_event_data" = "Incorrect event data format";
+
+"firebase.invalid_user_id" = "The user's ID cannot be empty";
+"firebase.user_not_found" = "The user was not found";
+"firebase.invalid_user_data" = "Invalid user data format";
+"firebase.user_not_found_in_event" = "The user was not found in the event";
+
+"comments.invalid_event_id" = "The event ID cannot be empty";
+"comments.invalid_comment_id" = "The comment ID cannot be empty";
+"comments.invalid_comment_data" = "Incorrect comment data format";
+"comments.placeholder"="Text ...";
+"comments.empty"="Empty comments";
+
+"firebase.event_added" = "Event added";
+"firebase.user_added" = "User added";
+"firebase.event_deleted" = "Event deleted";
+
+"photo_picker.no_camera_available" = "Camera is not available";
+"photo_picker.no_photo_selected" = "No photo selected";
+"photo_picker.permission_denied" = "Photo library access denied";
+"photo_picker.unknown_error" = "Unknown error";
+"photo_picker.cancelled" = "Selection cancelled";
+"photo_picker.size_exceeded" = "Photo size exceeds %d MB";
+
+"create_event.sign_up" = "Sign up";
+"create_event.info_alert" = "You can create your own event for a match or tournament for the next 2 weeks.";
+
+"common.save_error" = "Save error";
+"common.profile" = "Profile";
+"common.user" = "Info user";
+"common.cancel" = "Cancel";
+
+"create_avatar.choose_photo" = "Choose photo";
+"create_avatar.change_photo" = "Change photo";
+"infoInput.nikname"="Nikname";
+"regist.succes_regsit"="Successful registration";
+"regist.moving"="Moving on to the list of matches...";
+
+
+"base_regist.email" = "Email";
+"base_regist.profile" = "Profile";
+"base_regist.avatar" = "Avatar";
+"base_regist.city" = "City";
+"base_regist.enable_notifications" = "Enable notifications";
+
+"base_regist.enter_email" = "Enter your email";
+"base_regist.enter_profile_data" = "Enter your personal information";
+"base_regist.select_experience" = "Select your playing experience and position";
+"base_regist.select_avatar" = "Choose a profile photo";
+"base_regist.select_city" = "Choose the city where you will play";
+"base_regist.notifications_description" = "DVOR requests permission to send you notifications";
+
+"info_view.event" = "Event";
+"info_view.address" = "Address";
+"info_view.place" = "Place";
+"info_view.date" = "Date";
+"info_view.time" = "Time";
+
+"common.not_specified" = "Not specified";
+
+"Organizer"="Organizer";
+"Delete"="Delete";
+"Create event"="Create event";
+"Info"="Info";
+"Participants"="Participants";
+"Comments"="Comments";
+
+"sort" = "Sort";
+"filter" = "Filters";
+
+"sort.participants_count" = "By number of participants";
+"sort.time" = "By time";
+"sort.address" = "By address";
+
+"info.personal_information"="Personal information";
+"info.experience"="Experience";
+"info.games"="Games";
+"info.level"="Level";
+"info.city"="City";
+
+
+"cityview.placeholder"="Enter yout city";
+"Geo"="Geo";
+
+"registration.location_denied" = "Location access denied. Please enable it in device settings.";
+"registration.location_restricted" = "Location services are restricted on this device.";
+"registration.location_unavailable" = "Couldn't determine your location. Please try again.";
+"registration.city_not_found" = "Couldn't determine the city from your current location.";
+"registration.success_update"="Data updated successfully";
+
+"network.offline_error" = "No internet connection";
+"network.offline_title" = "No Internet Connection";
+"network.offline_message" = "Please check your connection and try again.";
+"network.retry" = "Retry";
+
+"common.editProfile"= "Edit profile";
+"common.delete"= "Delete";
+"alert.change"="What do you want to change?";
+"alert.nickname"="Nickname";
+"alert.avatar"="Avatar";
+"alert.geo"="Geo";
+"Update"="Update";
+
+"alert_title.delete"="Do you really want to log out";
+"alert_desc.refund"="You will be able to log in again";
+
+"auth_error_invalid_email_format" = "Please enter a valid email address";
+"auth_error_weak_password_format" = "Password must be at least 6 characters";
+"auth_error_email_already_in_use" = "An account with this email already exists";
+"auth_error_invalid_email" = "This email address is invalid";
+"auth_error_weak_password" = "This password is too weak";
+"auth_error_wrong_password" = "Incorrect password";
+"auth_error_user_not_found" = "No account found with this email";
+"auth_error_user_disabled" = "This account has been disabled";
+"auth_error_too_many_requests" = "Too many attempts. Please try again later";
+"auth_error_network" = "Network error. Please check your connection";
+"auth_error_operation_not_allowed" = "Email/password sign-in is not enabled";
+"auth_error_invalid_credential" = "Invalid credentials";
+"auth_error_missing_uid" = "Failed to retrieve user ID";
+"auth_error_unknown" = "Something went wrong. Please try again";
+
+"auth.back_button" = "Back";
+"auth.continue_button" = "Continue";
+"auth.email_placeholder" = "Email";
+"auth.password_placeholder" = "Password";
+"auth.title" = "Sign In";
+
+
+"enter_email.password_placeholder" = "Minimum 6 characters";
+"enter_email.email_description" = "Email";
+"enter_email.password_description" = "Password";
+
+"firebase.invalid_rating" = "Rating must be from 1 to 5";
+"firebase.already_rated" =  "You have already rated this game";
+"firebase.already_rated" = "You have already rated this game";
+
+"profile.delete_password_title" = "Confirm deletion";
+"profile.delete_password_message" = "Enter your password. Your profile, events and participation will be permanently deleted";
+"profile.delete_password_placeholder" = "Password";
+
+"report.title" = "Report";
+"report.message" = "Choose a reason";
+"report.action" = "Report";
+"report.sent" = "Thanks, we will review your report";
+"report.reason.spam" = "Spam";
+"report.reason.abuse" = "Abuse";
+"report.reason.inappropriate" = "Inappropriate content";
+"report.reason.other" = "Other";
+
+"block.title" = "Block this user?";
+"block.message" = "Their comments and events will be hidden";
+"block.action" = "Block";
+"block.done" = "User blocked";
+
+"legal.terms" = "Terms of Use";
+"legal.privacy" = "Privacy Policy";
+"legal.consent" = "By continuing you accept the %@ and the %@";
+
+"profile.sign_out" = "Sign out";
+"profile.delete_account" = "Delete account";
+"profile.delete_account_title" = "Delete account?";
+"profile.delete_account_message" = "Your profile, events and participation will be deleted permanently. This cannot be undone";
+"logout"="You need to register in the app";
+"Register"="Register";
+
+"report.title" = "Report";
+"report.message" = "Choose a reason";
+"report.sent" = "Thanks, we will review your report";
+"report.already" = "You have already reported this comment";
+"report.reason.spam" = "Spam";
+"report.reason.abuse" = "Abuse";
+"report.reason.inappropriate" = "Inappropriate content";
+"report.reason.other" = "Other";
+
+"block.title" = "Block this user?";
+"block.message" = "Their comments and events will be hidden";
+"block.action" = "Block";
+"report.action" = "Complain";
+
+"settings.title" = "Settings";
+"settings.button" = "Settings";
+"settings.section.safety" = "Safety";
+"settings.section.legal" = "Documents";
+"settings.section.account" = "Account";
+"settings.blocked_users" = "Blocked users";
+"settings.blocked_empty" = "You haven’t blocked anyone.";
+"settings.unblock" = "Unblock";
+"settings.privacy" = "Privacy Policy";
+"settings.terms" = "Terms of Use";
+
+"terms.consent.title" = "Terms of Use";
+"terms.consent.message" = "By creating an account, you agree to the Terms of Use and the Privacy Policy (links at the bottom of the screen). Insults, spam, and inappropriate content are not allowed in the app: you can report such materials, and we will block violators.";
+"terms.consent.accept" = "Accept and continue";
+"content.rejected" = "The text contains unacceptable expressions. Modify it and try again.";
+"auth.forgot_password" = "Forgot password?";
+"auth.reset.title" = "Reset password";
+"auth.reset.message" = "Enter your email, and we will send you a link to reset your password";
+"auth.reset.send" = "Send";
+"auth.reset.sent" = "If an account with this email exists, we have sent an email with a link";
